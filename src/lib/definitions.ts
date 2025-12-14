@@ -8,14 +8,14 @@ export type Product = {
   sizes: string[];
   colors: string[];
   stock: number;
-  gender: 'men' | 'women';
-  category: 'garments' | 'shoes' | 'sandals' | 'dresses';
+  gender: 'men';
+  category: 'shoes' | 'boots' | 'sandals';
   isFeatured?: boolean;
 };
 
 export type Category = {
   id: string;
   name: string;
-  gender: 'men' | 'women';
+  gender: 'men';
   slug: string;
 };

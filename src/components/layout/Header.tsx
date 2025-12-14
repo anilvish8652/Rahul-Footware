@@ -7,16 +7,10 @@ import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 
 const mainNav = [
-  {
-    title: 'Men',
-    href: '/products',
-    subLinks: [
-      { title: 'Garments', href: '/products?category=garments' },
-      { title: 'Shoes', href: '/products?category=shoes' },
-      { title: 'Sandals', href: '/products?category=sandals' },
-    ],
-  },
-  { title: 'Style Assistant', href: '/style-assistant' },
+    { title: 'Shoes', href: '/products?category=shoes' },
+    { title: 'Boots', href: '/products?category=boots' },
+    { title: 'Sandals', href: '/products?category=sandals' },
+    { title: 'Style Assistant', href: '/style-assistant' },
 ];
 
 export function Header() {
@@ -27,7 +21,7 @@ export function Header() {
       <div className="container flex h-16 max-w-7xl items-center justify-between">
         <div className="flex items-center gap-6">
           <Link href="/" className="font-headline text-xl font-semibold tracking-wider text-primary">
-            URBAN VOGUE
+            RAHUL FOOTWARE
           </Link>
           <nav className="hidden md:flex items-center gap-6">
             {mainNav.map((item) => (
@@ -69,7 +63,7 @@ export function Header() {
             <SheetContent side="left">
               <div className="p-4">
                 <Link href="/" className="mb-8 block font-headline text-xl font-semibold tracking-wider text-primary">
-                  URBAN VOGUE
+                  RAHUL FOOTWARE
                 </Link>
                 <nav className="flex flex-col gap-4">
                   {mainNav.map((item) => (

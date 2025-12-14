@@ -9,7 +9,6 @@ export default function HomePage() {
   const featuredProducts = products.filter(p => p.isFeatured);
   const heroImage = findImage('hero-banner');
   const promoImage1 = findImage('promo-banner-1');
-  const promoImage2 = findImage('promo-banner-2');
 
   return (
     <div className="space-y-16 pb-16">
@@ -27,8 +26,8 @@ export default function HomePage() {
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
         <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-white">
-          <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl">New Season Arrivals</h1>
-          <p className="mt-4 max-w-xl text-lg md:text-xl">Discover the latest trends and refresh your style.</p>
+          <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl">Step Up Your Style</h1>
+          <p className="mt-4 max-w-xl text-lg md:text-xl">Discover the latest collection of premium men's footwear.</p>
           <Button asChild size="lg" className="mt-8 bg-white text-primary hover:bg-white/90">
             <Link href="/products">
               Shop Now <ArrowRight className="ml-2 h-5 w-5" />
@@ -57,11 +56,11 @@ export default function HomePage() {
       <section className="container mx-auto max-w-7xl px-4">
         <div className="grid md:grid-cols-1 gap-8">
             <div className="relative aspect-video overflow-hidden rounded-lg">
-                {promoImage2 && <Image src={promoImage2.imageUrl} alt={promoImage2.description} fill className="object-cover" data-ai-hint={promoImage2.imageHint}/>}
+                {promoImage1 && <Image src={promoImage1.imageUrl} alt={promoImage1.description} fill className="object-cover" data-ai-hint={promoImage1.imageHint}/>}
                  <div className="absolute inset-0 bg-black/30 flex flex-col items-start justify-end p-8">
-                    <h3 className="font-headline text-3xl text-white">Men's Essentials</h3>
+                    <h3 className="font-headline text-3xl text-white">Built to Last</h3>
                      <Button asChild variant="secondary" className="mt-4">
-                        <Link href="/products">Shop Men</Link>
+                        <Link href="/products?category=boots">Shop Boots</Link>
                     </Button>
                 </div>
             </div>

@@ -3,8 +3,8 @@ import { Toaster } from '@/components/ui/toaster';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Urban Vogue',
-  description: 'Modern fashion for the urban soul.',
+  title: 'Rahul Footware',
+  description: 'Premium footwear for the modern man.',
 };
 
 export default function RootLayout({

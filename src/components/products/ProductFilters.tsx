@@ -9,8 +9,8 @@ import { Slider } from "@/components/ui/slider";
 
 export function ProductFilters() {
 
-  const sizes = ['S', 'M', 'L', 'XL', '8', '9', '10', '11', '12', '30', '32', '34', '36'];
-  const colors = ['White', 'Black', 'Cognac', 'Charcoal', 'Vintage Wash', 'Dark Indigo', 'White/Green', 'White/Navy', 'Brown'];
+  const sizes = ['7', '8', '9', '10', '11', '12'];
+  const colors = ['White', 'Black', 'Cognac', 'Charcoal', 'Brown', 'Navy'];
   
   return (
     <div className="space-y-8 p-2">
@@ -33,12 +33,12 @@ export function ProductFilters() {
           <AccordionTrigger>Category</AccordionTrigger>
           <AccordionContent className="space-y-2">
              <div className="flex items-center space-x-2">
-                <Checkbox id="cat-garments" />
-                <Label htmlFor="cat-garments">Garments</Label>
-              </div>
-               <div className="flex items-center space-x-2">
                 <Checkbox id="cat-shoes" />
                 <Label htmlFor="cat-shoes">Shoes</Label>
+              </div>
+               <div className="flex items-center space-x-2">
+                <Checkbox id="cat-boots" />
+                <Label htmlFor="cat-boots">Boots</Label>
               </div>
                <div className="flex items-center space-x-2">
                 <Checkbox id="cat-sandals" />

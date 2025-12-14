@@ -9,7 +9,7 @@ export default function AuthLayout({
     <div className="flex min-h-screen flex-col items-center justify-center bg-muted/40 p-4">
         <div className="absolute top-8">
             <Link href="/" className="font-headline text-2xl font-semibold tracking-wider text-primary">
-                URBAN VOGUE
+                RAHUL FOOTWARE
             </Link>
         </div>
         {children}
