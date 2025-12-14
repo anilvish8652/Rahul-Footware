@@ -9,11 +9,11 @@ import { Slider } from "@/components/ui/slider";
 
 export function ProductFilters() {
 
-  const sizes = ['XS', 'S', 'M', 'L', 'XL'];
-  const colors = ['White', 'Black', 'Blue', 'Red', 'Green', 'Nude'];
+  const sizes = ['S', 'M', 'L', 'XL', '8', '9', '10', '11', '12', '30', '32', '34', '36'];
+  const colors = ['White', 'Black', 'Cognac', 'Charcoal', 'Vintage Wash', 'Dark Indigo', 'White/Green', 'White/Navy', 'Brown'];
   
   return (
-    <div className="space-y-8">
+    <div className="space-y-8 p-2">
       <div className="md:hidden">
         <Select>
           <SelectTrigger className="w-full">
@@ -28,27 +28,7 @@ export function ProductFilters() {
         </Select>
       </div>
 
-      <Accordion type="multiple" defaultValue={['gender', 'category', 'price']} className="w-full">
-        <AccordionItem value="gender">
-          <AccordionTrigger>Gender</AccordionTrigger>
-          <AccordionContent>
-            <RadioGroup defaultValue="all">
-              <div className="flex items-center space-x-2">
-                <RadioGroupItem value="all" id="gender-all" />
-                <Label htmlFor="gender-all">All</Label>
-              </div>
-              <div className="flex items-center space-x-2">
-                <RadioGroupItem value="men" id="gender-men" />
-                <Label htmlFor="gender-men">Men</Label>
-              </div>
-              <div className="flex items-center space-x-2">
-                <RadioGroupItem value="women" id="gender-women" />
-                <Label htmlFor="gender-women">Women</Label>
-              </div>
-            </RadioGroup>
-          </AccordionContent>
-        </AccordionItem>
-
+      <Accordion type="multiple" defaultValue={['category', 'price']} className="w-full">
         <AccordionItem value="category">
           <AccordionTrigger>Category</AccordionTrigger>
           <AccordionContent className="space-y-2">
@@ -63,10 +43,6 @@ export function ProductFilters() {
                <div className="flex items-center space-x-2">
                 <Checkbox id="cat-sandals" />
                 <Label htmlFor="cat-sandals">Sandals</Label>
-              </div>
-               <div className="flex items-center space-x-2">
-                <Checkbox id="cat-dresses" />
-                <Label htmlFor="cat-dresses">Dresses</Label>
               </div>
           </AccordionContent>
         </AccordionItem>
@@ -108,6 +84,6 @@ export function ProductFilters() {
   );
 }
 
-function Button(props) {
+function Button(props: React.ButtonHTMLAttributes<HTMLButtonElement>) {
     return <button {...props} className="border rounded-md px-3 py-1 text-sm hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground" />
 }

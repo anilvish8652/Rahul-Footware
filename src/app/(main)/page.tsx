@@ -55,22 +55,13 @@ export default function HomePage() {
       
       {/* Promo Banners */}
       <section className="container mx-auto max-w-7xl px-4">
-        <div className="grid md:grid-cols-2 gap-8">
-            <div className="relative aspect-video overflow-hidden rounded-lg">
-                {promoImage1 && <Image src={promoImage1.imageUrl} alt={promoImage1.description} fill className="object-cover" data-ai-hint={promoImage1.imageHint}/>}
-                <div className="absolute inset-0 bg-black/30 flex flex-col items-start justify-end p-8">
-                    <h3 className="font-headline text-3xl text-white">Summer Edit</h3>
-                    <Button asChild variant="secondary" className="mt-4">
-                        <Link href="/products?gender=women">Shop Women</Link>
-                    </Button>
-                </div>
-            </div>
+        <div className="grid md:grid-cols-1 gap-8">
             <div className="relative aspect-video overflow-hidden rounded-lg">
                 {promoImage2 && <Image src={promoImage2.imageUrl} alt={promoImage2.description} fill className="object-cover" data-ai-hint={promoImage2.imageHint}/>}
                  <div className="absolute inset-0 bg-black/30 flex flex-col items-start justify-end p-8">
                     <h3 className="font-headline text-3xl text-white">Men's Essentials</h3>
                      <Button asChild variant="secondary" className="mt-4">
-                        <Link href="/products?gender=men">Shop Men</Link>
+                        <Link href="/products">Shop Men</Link>
                     </Button>
                 </div>
             </div>

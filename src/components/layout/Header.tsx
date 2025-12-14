@@ -8,22 +8,12 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 
 const mainNav = [
   {
-    title: 'Women',
-    href: '/products?gender=women',
-    subLinks: [
-      { title: 'Dresses', href: '/products?gender=women&category=dresses' },
-      { title: 'Garments', href: '/products?gender=women&category=garments' },
-      { title: 'Shoes', href: '/products?gender=women&category=shoes' },
-      { title: 'Sandals', href: '/products?gender=women&category=sandals' },
-    ],
-  },
-  {
     title: 'Men',
-    href: '/products?gender=men',
+    href: '/products',
     subLinks: [
-      { title: 'Garments', href: '/products?gender=men&category=garments' },
-      { title: 'Shoes', href: '/products?gender=men&category=shoes' },
-      { title: 'Sandals', href: '/products?gender=men&category=sandals' },
+      { title: 'Garments', href: '/products?category=garments' },
+      { title: 'Shoes', href: '/products?category=shoes' },
+      { title: 'Sandals', href: '/products?category=sandals' },
     ],
   },
   { title: 'Style Assistant', href: '/style-assistant' },
