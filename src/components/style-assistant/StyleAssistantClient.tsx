@@ -91,30 +91,39 @@ export function StyleAssistantClient({ wardrobeItems }: StyleAssistantClientProp
                             render={({ field }) => (
                               <FormItem className="flex flex-col items-center space-y-2">
                                 <FormControl>
-                                  <Checkbox
-                                    className="peer sr-only"
-                                    id={`item-${item.id}`}
-                                    checked={field.value?.includes(item.name)}
-                                    onCheckedChange={(checked) => {
-                                      return checked
-                                        ? field.onChange([...field.value, item.name])
-                                        : field.onChange(
-                                            field.value?.filter((value) => value !== item.name)
-                                          );
-                                    }}
-                                  />
+                                  <Label
+                                    htmlFor={`item-${item.id}`}
+                                    className="flex flex-col items-center gap-2 rounded-md border-2 border-muted bg-popover p-2 hover:bg-accent hover:text-accent-foreground peer-data-[state=checked]:border-primary [&:has([data-state=checked])]:border-primary"
+                                  >
+                                    <Checkbox
+                                      className="peer sr-only"
+                                      id={`item-${item.id}`}
+                                      checked={field.value?.includes(item.name)}
+                                      onCheckedChange={(checked) => {
+                                        return checked
+                                          ? field.onChange([...field.value, item.name])
+                                          : field.onChange(
+                                              field.value?.filter(
+                                                (value) => value !== item.name
+                                              )
+                                            );
+                                      }}
+                                    />
+                                    {image && (
+                                      <div className="relative w-full aspect-square">
+                                        <Image
+                                          src={image.imageUrl}
+                                          alt={item.name}
+                                          fill
+                                          className="object-cover rounded-sm"
+                                        />
+                                      </div>
+                                    )}
+                                    <span className="text-center text-sm">
+                                      {item.name}
+                                    </span>
+                                  </Label>
                                 </FormControl>
-                                <Label
-                                  htmlFor={`item-${item.id}`}
-                                  className="flex flex-col items-center gap-2 rounded-md border-2 border-muted bg-popover p-2 hover:bg-accent hover:text-accent-foreground peer-data-[state=checked]:border-primary [&:has([data-state=checked])]:border-primary"
-                                >
-                                  {image && (
-                                    <div className="relative w-full aspect-square">
-                                       <Image src={image.imageUrl} alt={item.name} fill className="object-cover rounded-sm" />
-                                    </div>
-                                  )}
-                                  <span className="text-center text-sm">{item.name}</span>
-                                </Label>
                               </FormItem>
                             )}
                           />
