@@ -17,11 +17,11 @@ export default function ProductsPage() {
 
         <Separator className="mb-8"/>
 
-        <div className="flex">
-          <Sidebar collapsible="icon" className="w-64">
+        <div className="flex flex-col md:flex-row">
+          <Sidebar collapsible="icon" className="w-full md:w-64">
             <SidebarContent>
-              <SidebarHeader>
-                 <h2 className="font-headline text-xl p-2">Filters</h2>
+              <SidebarHeader className="p-2">
+                 <h2 className="font-headline text-xl">Filters</h2>
               </SidebarHeader>
               <ProductFilters />
             </SidebarContent>
@@ -29,9 +29,9 @@ export default function ProductsPage() {
           <SidebarInset>
             <main>
               <div className="flex justify-between items-center mb-6 px-2">
-                <SidebarTrigger />
+                <SidebarTrigger className="md:hidden"/>
                 <p className="text-sm text-muted-foreground">{products.length} products</p>
-                <div className="hidden md:block w-48">
+                <div className="w-48">
                   <Select>
                     <SelectTrigger>
                       <SelectValue placeholder="Sort by" />
