@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { Menu, Search, ShoppingBag, User, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
 
 const mainNav = [
     { title: 'Shoes', href: '/products?category=shoes' },
@@ -61,6 +61,7 @@ export function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="left">
+                <SheetTitle className="sr-only">Menu</SheetTitle>
               <div className="p-4">
                 <Link href="/" className="mb-8 block font-headline text-xl font-semibold tracking-wider text-primary">
                   RAHUL FOOTWARE
