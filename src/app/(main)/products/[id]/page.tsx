@@ -32,11 +32,11 @@ export default function ProductPage({ params }: ProductPageProps) {
             <div className="flex items-center gap-4">
                 <div className="flex items-baseline gap-2">
                     <p className={cn('text-2xl font-bold text-primary', hasDiscount && 'line-through text-muted-foreground font-normal text-xl')}>
-                        ${product.price.toFixed(2)}
+                        ₹{product.price.toFixed(2)}
                     </p>
                     {hasDiscount && (
                         <p className="text-2xl font-bold text-destructive">
-                        ${product.discountPrice.toFixed(2)}
+                        ₹{product.discountPrice.toFixed(2)}
                         </p>
                     )}
                 </div>

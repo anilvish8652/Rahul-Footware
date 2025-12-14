@@ -19,7 +19,7 @@ export function CartView() {
     const price = item.product.discountPrice || item.product.price;
     return acc + price * item.quantity;
   }, 0);
-  const shipping = 5.00;
+  const shipping = 100.00;
   const total = subtotal + shipping;
 
   return (
@@ -39,7 +39,7 @@ export function CartView() {
                   <div className="flex-1">
                     <Link href={`/products/${item.product.id}`} className="font-medium hover:underline">{item.product.name}</Link>
                     <p className="text-sm text-muted-foreground">{item.size} / {item.color}</p>
-                    <p className="font-semibold text-primary mt-1">${price.toFixed(2)}</p>
+                    <p className="font-semibold text-primary mt-1">₹{price.toFixed(2)}</p>
                     <div className="flex items-center gap-2 mt-2">
                       <Button variant="outline" size="icon" className="h-8 w-8"><Minus className="h-4 w-4" /></Button>
                       <Input type="number" value={item.quantity} className="h-8 w-14 text-center" readOnly />
@@ -64,17 +64,17 @@ export function CartView() {
           <div className="space-y-3 text-sm">
             <div className="flex justify-between">
               <span>Subtotal</span>
-              <span>${subtotal.toFixed(2)}</span>
+              <span>₹{subtotal.toFixed(2)}</span>
             </div>
             <div className="flex justify-between">
               <span>Shipping</span>
-              <span>${shipping.toFixed(2)}</span>
+              <span>₹{shipping.toFixed(2)}</span>
             </div>
           </div>
           <Separator className="my-4" />
           <div className="flex justify-between font-semibold">
             <span>Total</span>
-            <span>${total.toFixed(2)}</span>
+            <span>₹{total.toFixed(2)}</span>
           </div>
           <Button asChild size="lg" className="w-full mt-6">
             <Link href="/checkout">Proceed to Checkout</Link>

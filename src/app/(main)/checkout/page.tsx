@@ -5,8 +5,8 @@ import { Separator } from "@/components/ui/separator";
 import { CreditCard, Lock } from "lucide-react";
 
 export default function CheckoutPage() {
-    const subtotal = 144.99;
-    const shipping = 5.00;
+    const subtotal = 11599;
+    const shipping = 100;
     const total = subtotal + shipping;
   return (
     <div className="container mx-auto max-w-7xl px-4 py-8 md:py-12">
@@ -34,11 +34,11 @@ export default function CheckoutPage() {
             <div className="grid grid-cols-3 gap-4">
                  <div className="space-y-2 col-span-2">
                     <Label htmlFor="city">City</Label>
-                    <Input id="city" placeholder="New York" />
+                    <Input id="city" placeholder="Mumbai" />
                 </div>
                  <div className="space-y-2">
-                    <Label htmlFor="zip">ZIP Code</Label>
-                    <Input id="zip" placeholder="10001" />
+                    <Label htmlFor="zip">PIN Code</Label>
+                    <Input id="zip" placeholder="400001" />
                 </div>
             </div>
              <div className="space-y-2">
@@ -75,28 +75,28 @@ export default function CheckoutPage() {
             <div className="space-y-3 text-sm">
                 <div className="flex justify-between">
                     <span>Classic White Tee x 1</span>
-                    <span>$45.00</span>
+                    <span>₹3600.00</span>
                 </div>
                  <div className="flex justify-between">
                     <span>Floral Summer Dress x 1</span>
-                    <span>$99.99</span>
+                    <span>₹7999.00</span>
                 </div>
             </div>
             <Separator className="my-4" />
              <div className="space-y-3 text-sm">
                 <div className="flex justify-between">
                 <span>Subtotal</span>
-                <span>${subtotal.toFixed(2)}</span>
+                <span>₹{subtotal.toFixed(2)}</span>
                 </div>
                 <div className="flex justify-between">
                 <span>Shipping</span>
-                <span>${shipping.toFixed(2)}</span>
+                <span>₹{shipping.toFixed(2)}</span>
                 </div>
             </div>
             <Separator className="my-4" />
             <div className="flex justify-between font-semibold text-lg">
                 <span>Total</span>
-                <span>${total.toFixed(2)}</span>
+                <span>₹{total.toFixed(2)}</span>
             </div>
             <Button size="lg" className="w-full mt-6">
               <Lock className="mr-2 h-5 w-5" />

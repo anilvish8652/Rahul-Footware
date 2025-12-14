@@ -35,11 +35,11 @@ export function ProductCard({ product }: ProductCardProps) {
         <h3 className="font-medium text-foreground">{product.name}</h3>
         <div className="mt-1 flex items-center justify-center gap-2">
           <p className={cn('text-sm font-semibold text-primary', hasDiscount && 'line-through text-muted-foreground')}>
-            ${product.price.toFixed(2)}
+            ₹{product.price.toFixed(2)}
           </p>
           {hasDiscount && (
             <p className="text-sm font-semibold text-destructive">
-              ${product.discountPrice.toFixed(2)}
+              ₹{product.discountPrice.toFixed(2)}
             </p>
           )}
         </div>

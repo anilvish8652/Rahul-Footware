@@ -74,10 +74,10 @@ export function ProductFilters() {
         <AccordionItem value="price">
           <AccordionTrigger>Price</AccordionTrigger>
           <AccordionContent className="px-1 pt-2">
-            <Slider defaultValue={[100]} max={500} step={10} />
+            <Slider defaultValue={[10000]} max={40000} step={1000} />
             <div className="mt-2 flex justify-between text-sm text-muted-foreground">
-                <span>$0</span>
-                <span>$500</span>
+                <span>₹0</span>
+                <span>₹40000</span>
             </div>
           </AccordionContent>
         </AccordionItem>
