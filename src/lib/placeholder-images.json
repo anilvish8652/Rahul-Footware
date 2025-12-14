@@ -1,3 +1,100 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-banner",
+      "description": "A stylish hero banner for the homepage.",
+      "imageUrl": "https://images.unsplash.com/photo-1627577279497-4b24bf1021b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmYXNoaW9uJTIwbW9kZWx8ZW58MHx8fHwxNzY1NjA5MTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion model"
+    },
+    {
+      "id": "promo-banner-1",
+      "description": "Promotional banner for a new collection.",
+      "imageUrl": "https://images.unsplash.com/photo-1623537699596-064b7a813b16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdW1tZXIlMjBjb2xsZWN0aW9ufGVufDB8fHx8MTc2NTcyODYxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "summer collection"
+    },
+    {
+      "id": "promo-banner-2",
+      "description": "Promotional banner for a sale event.",
+      "imageUrl": "https://images.unsplash.com/photo-1626413166129-02245c77576c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmYXNoaW9uJTIwc2FsZXxlbnwwfHx8fDE3NjU3Mjg2MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion sale"
+    },
+    {
+      "id": "prod-1-img-1",
+      "description": "Front view of a men's classic white tee.",
+      "imageUrl": "https://images.unsplash.com/photo-1598554793905-075f7b355cd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3aGl0ZSUyMHQtc2hpcnR8ZW58MHx8fHwxNzY1Njg0NjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white t-shirt"
+    },
+    {
+      "id": "prod-1-img-2",
+      "description": "Side view of a men's classic white tee.",
+      "imageUrl": "https://images.unsplash.com/photo-1629426958003-35a5583b2977?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYW4lMjB3ZWFyaW5nJTIwdC1zaGlydHxlbnwwfHx8fDE3NjU3Mjg2MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man wearing t-shirt"
+    },
+    {
+      "id": "prod-2-img-1",
+      "description": "Women's floral summer dress.",
+      "imageUrl": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmbG9yYWwlMjBkcmVzc3xlbnwwfHx8fDE3NjU2MzI5Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "floral dress"
+    },
+    {
+      "id": "prod-3-img-1",
+      "description": "Men's leather boots.",
+      "imageUrl": "https://images.unsplash.com/photo-1602250523361-ff299f086e1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsZWF0aGVyJTIwYm9vdHN8ZW58MHx8fHwxNzY1NjU3MTI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather boots"
+    },
+    {
+      "id": "prod-4-img-1",
+      "description": "Women's high-heel sandals.",
+      "imageUrl": "https://images.unsplash.com/photo-1573100925118-870b8efc799d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoaWdoJTIwaGVlbHN8ZW58MHx8fHwxNzY1NzE0OTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "high heels"
+    },
+    {
+      "id": "prod-5-img-1",
+      "description": "Men's slim-fit denim jeans.",
+      "imageUrl": "https://images.unsplash.com/photo-1621059591080-d5db06386b53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkZW5pbSUyMGplYW5zfGVufDB8fHx8MTc2NTcxMzgzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "denim jeans"
+    },
+    {
+      "id": "prod-6-img-1",
+      "description": "Women's silk blouse.",
+      "imageUrl": "https://images.unsplash.com/photo-1756483496981-05b741fdd40a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaWxrJTIwYmxvdXNlfGVufDB8fHx8MTc2NTcyODYxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silk blouse"
+    },
+    {
+      "id": "prod-7-img-1",
+      "description": "Men's casual sneakers.",
+      "imageUrl": "https://images.unsplash.com/photo-1597350584914-55bb62285896?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3aGl0ZSUyMHNuZWFrZXJzfGVufDB8fHx8MTc2NTcyMTc4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white sneakers"
+    },
+    {
+      "id": "prod-8-img-1",
+      "description": "Women's leather tote bag.",
+      "imageUrl": "https://images.unsplash.com/photo-1608731267464-c0c889c2ff92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsZWF0aGVyJTIwYmFnfGVufDB8fHx8MTc2NTY5NTIxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather bag"
+    },
+    {
+      "id": "prod-9-img-1",
+      "description": "Men's wool coat.",
+      "imageUrl": "https://images.unsplash.com/photo-1649566169356-e47e8d9809e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b29sJTIwY29hdHxlbnwwfHx8fDE3NjU3Mjg2MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wool coat"
+    },
+    {
+      "id": "prod-10-img-1",
+      "description": "Women's evening gown.",
+      "imageUrl": "https://images.unsplash.com/photo-1682183948920-16d882bd786d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxldmVuaW5nJTIwZ293bnxlbnwwfHx8fDE3NjU3Mjg2MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "evening gown"
+    },
+    {
+      "id": "prod-11-img-1",
+      "description": "Men's leather sandals.",
+      "imageUrl": "https://images.unsplash.com/photo-1761511110765-7c26f5412ebd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGVhdGhlciUyMHNhbmRhbHN8ZW58MHx8fHwxNzY1NzI4NjE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather sandals"
+    },
+    {
+      "id": "prod-12-img-1",
+      "description": "Women's flat sandals.",
+      "imageUrl": "https://images.unsplash.com/photo-1625318880583-bfb5a1fa0202?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmbGF0JTIwc2FuZGFsc3xlbnwwfHx8fDE3NjU3Mjg2MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flat sandals"
+    }
+  ]
 }
